@@ -1,0 +1,45 @@
+#include <stdio.h>
+
+int main() {
+    float x1, y1, x2, y2, x, y;
+
+    printf("un programme qui vérifie si un point est situé sur un segment\n");
+    // Saisie de point 1
+    printf("Point A du segment (x1 y1) : ");
+    scanf("%f %f", &x1, &y1);
+
+    // Saisie de point 2
+    printf("Point B du segment (x2 y2) : ");
+    scanf("%f %f", &x2, &y2);
+
+    printf("Point a tester (x y) : ");
+    scanf("%f %f", &x, &y);
+
+    // Vérification si le point est aligné avec le segment :
+    float aligne = (x - x1) * (y2 - y1) - (y - y1) * (x2 - x1);
+
+    // Vérification si le point est entre A et B :
+    int entre_x = 0;
+    int entre_y = 0;
+
+    if (x1 <= x2) {
+        entre_x = (x >= x1 && x <= x2);
+    } else {
+        entre_x = (x >= x2 && x <= x1);
+    }
+
+    if (y1 <= y2) {
+        entre_y = (y >= y1 && y <= y2);
+    } else {
+        entre_y = (y >= y2 && y <= y1);
+    }
+
+    // L'affichage du résultat :
+    if (aligne == 0 && entre_x && entre_y) {
+        printf("Le point (%.2f, %.2f) est sur le segment!\n", x, y);
+    } else {
+        printf("Le point (%.2f, %.2f) n'est pas sur le segment.\n", x, y);
+    }
+
+    return 0;
+}

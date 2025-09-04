@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int a, b;
+    // Déclaration d'un variable pour stocker la somme:
+    int somme;
+
+    printf("veuillez saisir la valeur du premier nombre :\n");
+    scanf("%d", &a);
+    printf("veuillez saisir la valeur du deuxieme nombre :\n");
+    scanf("%d", &b);
+
+    // si la condition est vraie :
+    if(a%2==0 && b%2 == 0){
+            somme = (a+b) * 3;
+        printf("Resultat : %d", somme);
+        }
+    // sinon:
+    else{
+        somme  = a+b;
+        printf("Resultat : %d", somme);
+    }
+    return 0;
+}

@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int x;
+
+    printf("un programme qui determine la nature d'un nombre :\n");
+    printf("veuillez saisir un nombre :\n");
+    scanf("%d", &x);
+
+    if(x%2 == 0)
+        printf("le nombre est pair");
+    else
+        printf("le nombre est impair");
+    return 0;
+}

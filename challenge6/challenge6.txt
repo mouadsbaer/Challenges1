@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int x;
+    printf("un programme qui détermine si un nombre positif, negatif ou null\n");
+    printf("veuillez saisir un nombre :\n");
+    scanf("%d", &x);
+
+    if(x > 0)
+        printf("le nombre est positif !!");
+    else if(x==0)
+        printf("le nombre est null");
+    else
+        printf("le nombre est negatif");
+    return 0;
+}

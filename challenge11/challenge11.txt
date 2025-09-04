@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+int main() {
+    // L'initialisation du générateur de nombres aléatoires :
+    srand(time(NULL));
+
+    // Génération d'un nombre entre 1 et 7 :
+    int nombre = (rand() % 7) + 1;
+
+    // L'affichage du jour correspondant avec switch  :
+    printf("Nombre genere : %d\n", nombre);
+    printf("Jour de la semaine : ");
+
+    switch(nombre) {
+        case 1:
+            printf("Lundi\n");
+            break;
+        case 2:
+            printf("Mardi\n");
+            break;
+        case 3:
+            printf("Mercredi\n");
+            break;
+        case 4:
+            printf("Jeudi\n");
+            break;
+        case 5:
+            printf("Vendredi\n");
+            break;
+        case 6:
+            printf("Samedi\n");
+            break;
+        case 7:
+            printf("Dimanche\n");
+            break;
+        default:
+            printf("Erreur : nombre invalide\n");
+            break;
+    }
+
+    return 0;
+}

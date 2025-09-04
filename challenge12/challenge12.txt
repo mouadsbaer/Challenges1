@@ -1,0 +1,44 @@
+#include <stdio.h>
+
+int main() {
+    int h1, m1, s1, h2, m2, s2;
+
+    // Saisie du premier instant
+    printf(" veuillez sasir un premier instant (HH MM SS) : ");
+    scanf("%d %d %d", &h1, &m1, &s1);
+
+    // Saisie du second instant
+    printf(" veuillez saisir un second instant (HH MM SS) : ");
+    scanf("%d %d %d", &h2, &m2, &s2);
+
+    if (h1 < h2) {
+        printf("Le second instant precede le premier\n");
+    }
+    else if (h1 > h2) {
+        printf("Le premier instant precede le second \n");
+    }
+    else {
+        // si les heures égales, on compare les minutes
+        if (m1 < m2) {
+            printf("Le second instant precede le premier\n");
+        }
+        else if (m1 > m2) {
+            printf("Le premier instant precede le second\n");
+        }
+        else {
+            // si les minutes égales, on compare les secondes
+            if (s1 < s2) {
+                printf("Le second instant precede le premier\n");
+            }
+            else if (s1 > s2) {
+                printf("Le premier instant precede le second\n");
+            }
+            // si les secondes égales,donc les instants
+            else {
+                printf("Les deux instants sont identiques\n");
+            }
+        }
+    }
+
+    return 0;
+}

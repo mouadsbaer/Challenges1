@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+int main()
+{
+    int a,b,c, delta;
+    float x1, x2;
+    printf("veuillez saisir la valeur du premier entier :\n");
+    scanf("%d", &a);
+    printf("veuillez saisir la valeur du deuxieme entier :\n");
+    scanf("%d", &b);
+    printf("veuillez saisir la valeur du troisieme entier :\n");
+    scanf("%d", &c);
+
+    // calcul de delta :
+    delta = pow(b,2) - 4*a*c;
+
+    if(delta>0){
+        // Calcul des deux solutions réelles distinctes
+        x1 = (-b + sqrt(delta)) / (2 * a);
+        x2 = (-b - sqrt(delta)) / (2 * a);
+
+        // l'affichage de résultats :
+        printf("Delta > 0, donc deux solutions réelles distinctes :\n");
+        printf("x1 = %.2f\n", x1);
+        printf("x2 = %.2f\n", x2);
+    }
+    else if (delta == 0) {
+        // Une solution réelle double
+        x1 = -b / (2 * a);
+        printf("Delta = 0, donc une solution réelle double :\n");
+        printf("x = %.2f\n", x1);
+    }
+    else {
+        // pas de solution réelle :
+        printf("Delta < 0, donc il n y a pas une solution réelle");
+    }
+    return 0;
+}

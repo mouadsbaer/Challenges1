@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    char x;
+    printf("un programme qui vérifie si un caractère saisi est une voyelle\n");
+    printf("veuillez saisir un caractère :\n");
+    scanf("%c", &x);
+
+    switch(x){
+        case 'a': case 'A': case 'o': case 'O': case 'e': case 'E':
+        case 'i': case 'I': case 'u': case 'U': case 'y': case 'Y':
+            printf("ce caractere est une voyelle \n");
+            break;
+        default:
+            printf("le caractere est une consonne\n");
+            break;
+    }
+    return 0;
+}

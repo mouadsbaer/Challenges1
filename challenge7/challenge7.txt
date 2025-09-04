@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    char x;
+
+    printf("un programme qui vérifie si un caractère est une lettre majuscule\n");
+    printf("veuillez saisir un caractère :\n");
+    scanf("%c", &x);
+
+    if(x>= 65 && x<=90)
+        printf("le nombre est MAJISCULE");
+    else
+        printf("le nombre est miniscule");
+    return 0;
+}

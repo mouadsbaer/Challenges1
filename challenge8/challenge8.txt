@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    float moyenne
+
+    printf("un programme qui attribue une mention selon la moyenne d’un étudiant\n");
+    scanf("%f", &moyenne);
+
+    if(moyenne >= 16)
+        printf("Très Bien");
+    else if(moyenne < 16 && moyenne >= 14)
+        printf("Bien");
+    else if(moyenne < 14 && moyeene >= 12)
+        printf("Assez Bien");
+    else if(moyenne < 12 && moyenne >= 10)
+        printf("passable");
+    else
+        printf("Echec");
+    return 0;
+}
